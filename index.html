@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kid Gym Planner</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232463c9%22/%3E%3Cpath d=%22M32 0v32H0z%22 fill=%22%23cf3540%22/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="panel">
+        <header class="brand">
+          <div class="logo">KG</div>
+          <div>
+            <h1>Basement Kid Gym</h1>
+            <p id="roomSummary"></p>
+          </div>
+        </header>
+
+        <section class="card" id="selSection" hidden>
+          <div class="card-head">
+            <h2 id="selTitle">Selected</h2>
+            <button class="icon-btn" id="selClose" title="Deselect (Esc)">✕</button>
+          </div>
+          <div id="selBody"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Layouts</h2></div>
+          <p class="hint layouts-hint">Themed for a 4–5 year old, using what you own. Each one shows a few pieces; the rest stay hidden in the list.</p>
+          <div id="layouts"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Add equipment</h2></div>
+          <div id="catalog"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head">
+            <h2>In this room <span id="itemCount" class="count"></span></h2>
+            <button id="btnToggleAll" class="ghost small" type="button">Hide all</button>
+          </div>
+          <ul id="itemList"></ul>
+          <div class="btn-row">
+            <button id="btnExport">Export</button>
+            <button id="btnImport">Import</button>
+            <button id="btnReset" class="ghost">Reset</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Room</h2></div>
+          <div id="roomBody"></div>
+        </section>
+      </aside>
+
+      <main id="stage">
+        <div id="viewbar">
+          <button data-view="overview" class="active">3D</button>
+          <button data-view="top">Plan</button>
+          <button data-view="wall">Back wall</button>
+          <button data-view="doorway">Grown-up eye</button>
+          <button data-view="kid">Kid eye</button>
+          <span class="sep"></span>
+          <button id="btnShot" title="Save a PNG of this view">PNG</button>
+          <a id="btnGuide" href="./guide.html" title="Step-by-step wall build guide">Build guide</a>
+        </div>
+        <div id="readout"></div>
+        <div id="help">
+          Drag: orbit · Right-drag: pan · Scroll: zoom · Click an item to select, drag it to move ·
+          <kbd>R</kbd> 90° · <kbd>Q</kbd>/<kbd>E</kbd> 15° · arrows nudge 1" · <kbd>D</kbd> duplicate · <kbd>Del</kbd> delete
+        </div>
+      </main>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" hidden />
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

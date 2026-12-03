@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kid Gym Build Guide</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232463c9%22/%3E%3Cpath d=%22M32 0v32H0z%22 fill=%22%23cf3540%22/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/guide.css" />
+  </head>
+  <body>
+    <div id="g-app">
+      <main id="g-stage">
+        <header id="g-top">
+          <a class="g-logo" href="./index.html" title="Back to the planner">KG</a>
+          <div class="g-top-text">
+            <div class="g-kicker">Kid Gym Walls · Build Guide</div>
+            <div id="g-crumb"></div>
+          </div>
+          <button id="g-toc-btn" class="g-pill" type="button" aria-expanded="false">All steps</button>
+        </header>
+        <div id="g-progress"><div id="g-progress-bar"></div></div>
+        <div id="g-inset" hidden><div id="g-inset-cap"></div></div>
+        <nav id="g-controls" aria-label="Step controls">
+          <button id="g-prev" type="button" title="Previous (←)">‹</button>
+          <button id="g-replay" type="button" title="Replay animation (space)"><span class="ic">↻</span><span class="lb"> Replay</span></button>
+          <button id="g-auto" type="button" title="Play through automatically"><span class="ic">▶</span><span class="lb"> Auto</span></button>
+          <button id="g-next" type="button" class="primary" title="Next (→)">Next ›</button>
+        </nav>
+      </main>
+      <aside id="g-panel">
+        <div id="g-step"></div>
+      </aside>
+      <div id="g-toc" hidden>
+        <div class="g-toc-head">
+          <h2>All steps</h2>
+          <button id="g-toc-close" class="g-pill" type="button">Close</button>
+        </div>
+        <ol id="g-toc-list"></ol>
+      </div>
+    </div>
+    <script type="module" src="/src/guide.js"></script>
+  </body>
+</html>
